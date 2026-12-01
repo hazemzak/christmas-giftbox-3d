@@ -1,19 +1,64 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gift Box 3D v9</title>
+<title>Christmas set · screening</title>
 <style>
-:root{--bg:#120607;--fg:#f3e6d3;--gold:#d9a548;--dim:#a8957d}
+:root{--bg:#120607;--fg:#f3e6d3;--gold:#d9a548;--dim:#a8957d;--ok:#7fc48a;--no:#e0735a;--rev:#e8c15a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding:24px 16px}
-main{max-width:1100px;margin:0 auto}h1{font-weight:600;letter-spacing:.02em;margin:0 0 4px}p{color:var(--dim);margin:0 0 18px}
-video{width:100%;aspect-ratio:2048/1080;background:#000;border:1px solid #3a1a12}
-.dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
-a.b{display:inline-block;padding:12px 18px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;border-radius:6px}
+main{max-width:1100px;margin:0 auto}h1{font-weight:600;letter-spacing:.02em;margin:0 0 4px}h2{font-weight:600;margin:40px 0 4px}
+p{color:var(--dim);margin:0 0 18px}
+video{width:100%;background:#000;border:1px solid #3a1a12;display:block}
+.v9 video{aspect-ratio:2048/1080}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+a.b{display:inline-block;padding:10px 16px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;border-radius:6px}
 a.b.main{background:var(--gold);color:var(--bg);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;margin-top:16px}
+.card{border:1px solid #3a1a12;border-radius:8px;padding:12px;background:#1a0a0b}
+.card video{aspect-ratio:16/9}
+.card h3{margin:10px 0 2px;font-size:17px;font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;padding:3px 8px;border-radius:4px;margin:4px 0 6px}
+.tag.final{background:var(--ok);color:#08140a}.tag.rev{background:var(--rev);color:#1a1205}.tag.no{background:var(--no);color:#1a0705}
+.note{color:var(--dim);font-size:14px;margin:0}
 </style></head><body><main>
-<h1>Gift Box 3D — v9</h1>
+
+<section class="v9">
+<h1>Gift Box 3D · v9</h1>
 <p>Unreal 5.8 · 2048×1080 · 20 s · reindeer leap + banner ending</p>
 <video src="media/giftbox_3d_v9_2048x1080.mp4" controls playsinline preload="metadata"></video>
 <div class="dl">
 <a class="b main" href="media/giftbox_3d_v9_2048x1080.mp4" download>Download full res (2048×1080)</a>
 <a class="b" href="media/giftbox_3d_v9_whatsapp.mp4" download>Download small (1280, 9 MB)</a>
-</div></main></body></html>
+</div>
+</section>
+
+<h2>Christmas films · 30 s, Google Flow</h2>
+<p>All v1 cuts so far · 1280×720 previews (final delivery is upscaled to 2048×1080) · silent here, music is added at delivery · updated 1 Dec 2026</p>
+<div class="grid">
+
+<div class="card"><video src="media/films/01_gift_box_v1.mp4" poster="media/films/01_gift_box_v1.jpg" controls playsinline preload="none"></video>
+<h3>1 · Gift Box</h3><span class="tag final">FINAL v1</span>
+<p class="note">Approved to send. Still to do: licensed music + 2K upscale.</p>
+<div class="dl"><a class="b main" href="media/films/01_gift_box_v1.mp4" download>Download</a></div></div>
+
+<div class="card"><video src="media/films/05_gingerbread_v1.mp4" poster="media/films/05_gingerbread_v1.jpg" controls playsinline preload="none"></video>
+<h3>5 · Gingerbread House</h3><span class="tag rev">IN REVIEW · v1</span>
+<p class="note">Clean build (walls, roof, door drop in, banner). Two reviewers checking it now.</p>
+<div class="dl"><a class="b main" href="media/films/05_gingerbread_v1.mp4" download>Download</a></div></div>
+
+<div class="card"><video src="media/films/02_sleigh_v1.mp4" poster="media/films/02_sleigh_v1.jpg" controls playsinline preload="none"></video>
+<h3>2 · Sleigh Night Flight</h3><span class="tag no">NOT FINAL · v1</span>
+<p class="note">Sleigh hovers 6 s, empty stretch at 14 to 19 s, reindeer count changes. v2 in progress.</p>
+<div class="dl"><a class="b main" href="media/films/02_sleigh_v1.mp4" download>Download</a></div></div>
+
+<div class="card"><video src="media/films/03_workshop_v1.mp4" poster="media/films/03_workshop_v1.jpg" controls playsinline preload="none"></video>
+<h3>3 · Santa's Workshop</h3><span class="tag no">NOT FINAL · v1</span>
+<p class="note">Toys vanish mid-belt at 9.8 s, sack changes size. v2: toys drop into the sack.</p>
+<div class="dl"><a class="b main" href="media/films/03_workshop_v1.mp4" download>Download</a></div></div>
+
+<div class="card"><video src="media/films/04_train_v1.mp4" poster="media/films/04_train_v1.jpg" controls playsinline preload="none"></video>
+<h3>4 · Toy Train</h3><span class="tag no">NOT FINAL · v1</span>
+<p class="note">Train drives backwards and flips at the end. v2: engine leads, enters from the right.</p>
+<div class="dl"><a class="b main" href="media/films/04_train_v1.mp4" download>Download</a></div></div>
+
+</div>
+<p style="margin-top:28px">Coming: 6 · Family Table (rendering) · 7 · Tower of Presents.</p>
+</main></body></html>
